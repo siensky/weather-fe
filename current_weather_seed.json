@@ -1,0 +1,1472 @@
+[
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7781e"
+    },
+    "temperatureC": -4.0,
+    "feelsLikeC": -5.0,
+    "windKph": 6.0,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 0,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7781f"
+    },
+    "temperatureC": -3.0,
+    "feelsLikeC": -3.5,
+    "windKph": 7.4,
+    "precipAmountMm": 0.6,
+    "precipType": "snow",
+    "uvIndex": 1,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77820"
+    },
+    "temperatureC": -2.0,
+    "feelsLikeC": -2.0,
+    "windKph": 8.8,
+    "precipAmountMm": 1.2,
+    "precipType": "snow",
+    "uvIndex": 2,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77821"
+    },
+    "temperatureC": -1.0,
+    "feelsLikeC": -2.0,
+    "windKph": 10.2,
+    "precipAmountMm": 1.8,
+    "precipType": "snow",
+    "uvIndex": 3,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77822"
+    },
+    "temperatureC": 0.0,
+    "feelsLikeC": -0.5,
+    "windKph": 11.6,
+    "precipAmountMm": 2.4,
+    "precipType": "snow",
+    "uvIndex": 4,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77823"
+    },
+    "temperatureC": 1.0,
+    "feelsLikeC": 1.0,
+    "windKph": 13.0,
+    "precipAmountMm": 3.0,
+    "precipType": "snow",
+    "uvIndex": 5,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77824"
+    },
+    "temperatureC": 2.0,
+    "feelsLikeC": 1.0,
+    "windKph": 14.4,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77825"
+    },
+    "temperatureC": 3.0,
+    "feelsLikeC": 2.5,
+    "windKph": 15.8,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77826"
+    },
+    "temperatureC": 4.0,
+    "feelsLikeC": 4.0,
+    "windKph": 17.2,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 8,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77827"
+    },
+    "temperatureC": 5.0,
+    "feelsLikeC": 4.0,
+    "windKph": 18.6,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 9,
+    "weatherEmoji": "☀️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77828"
+    },
+    "temperatureC": 6.0,
+    "feelsLikeC": 5.5,
+    "windKph": 20.0,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 10,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77829"
+    },
+    "temperatureC": 7.0,
+    "feelsLikeC": 7.0,
+    "windKph": 21.4,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7782a"
+    },
+    "temperatureC": 8.0,
+    "feelsLikeC": 7.0,
+    "windKph": 22.8,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 1,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7782b"
+    },
+    "temperatureC": 9.0,
+    "feelsLikeC": 8.5,
+    "windKph": 24.2,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 2,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7782c"
+    },
+    "temperatureC": 10.0,
+    "feelsLikeC": 10.0,
+    "windKph": 25.6,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7782d"
+    },
+    "temperatureC": 11.0,
+    "feelsLikeC": 10.0,
+    "windKph": 27.0,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 4,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7782e"
+    },
+    "temperatureC": 12.0,
+    "feelsLikeC": 11.5,
+    "windKph": 28.4,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 5,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7782f"
+    },
+    "temperatureC": 13.0,
+    "feelsLikeC": 13.0,
+    "windKph": 29.8,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77830"
+    },
+    "temperatureC": 14.0,
+    "feelsLikeC": 13.0,
+    "windKph": 31.2,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 7,
+    "weatherEmoji": "☀️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77831"
+    },
+    "temperatureC": 15.0,
+    "feelsLikeC": 14.5,
+    "windKph": 32.6,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 8,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77832"
+    },
+    "temperatureC": 16.0,
+    "feelsLikeC": 16.0,
+    "windKph": 6.0,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 9,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77833"
+    },
+    "temperatureC": 17.0,
+    "feelsLikeC": 16.0,
+    "windKph": 7.4,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 10,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77834"
+    },
+    "temperatureC": 18.0,
+    "feelsLikeC": 17.5,
+    "windKph": 8.8,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77835"
+    },
+    "temperatureC": 19.0,
+    "feelsLikeC": 19.0,
+    "windKph": 10.2,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 1,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77836"
+    },
+    "temperatureC": 20.0,
+    "feelsLikeC": 19.0,
+    "windKph": 11.6,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 2,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77837"
+    },
+    "temperatureC": 21.0,
+    "feelsLikeC": 20.5,
+    "windKph": 13.0,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77838"
+    },
+    "temperatureC": 22.0,
+    "feelsLikeC": 22.0,
+    "windKph": 14.4,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 4,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77839"
+    },
+    "temperatureC": 23.0,
+    "feelsLikeC": 22.0,
+    "windKph": 15.8,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 5,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7783a"
+    },
+    "temperatureC": 24.0,
+    "feelsLikeC": 23.5,
+    "windKph": 17.2,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7783b"
+    },
+    "temperatureC": 25.0,
+    "feelsLikeC": 25.0,
+    "windKph": 18.6,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7783c"
+    },
+    "temperatureC": 26.0,
+    "feelsLikeC": 25.0,
+    "windKph": 20.0,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 8,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7783d"
+    },
+    "temperatureC": 27.0,
+    "feelsLikeC": 26.5,
+    "windKph": 21.4,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 9,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7783e"
+    },
+    "temperatureC": 28.0,
+    "feelsLikeC": 28.0,
+    "windKph": 22.8,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 10,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7783f"
+    },
+    "temperatureC": 29.0,
+    "feelsLikeC": 28.0,
+    "windKph": 24.2,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77840"
+    },
+    "temperatureC": 30.0,
+    "feelsLikeC": 29.5,
+    "windKph": 25.6,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 1,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77841"
+    },
+    "temperatureC": 31.0,
+    "feelsLikeC": 31.0,
+    "windKph": 27.0,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 2,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77842"
+    },
+    "temperatureC": 32.0,
+    "feelsLikeC": 31.0,
+    "windKph": 28.4,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 3,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77843"
+    },
+    "temperatureC": -4.0,
+    "feelsLikeC": -4.5,
+    "windKph": 29.8,
+    "precipAmountMm": 0.6,
+    "precipType": "snow",
+    "uvIndex": 4,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77844"
+    },
+    "temperatureC": -3.0,
+    "feelsLikeC": -3.0,
+    "windKph": 31.2,
+    "precipAmountMm": 1.2,
+    "precipType": "snow",
+    "uvIndex": 5,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77845"
+    },
+    "temperatureC": -2.0,
+    "feelsLikeC": -3.0,
+    "windKph": 32.6,
+    "precipAmountMm": 1.8,
+    "precipType": "snow",
+    "uvIndex": 6,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77846"
+    },
+    "temperatureC": -1.0,
+    "feelsLikeC": -1.5,
+    "windKph": 6.0,
+    "precipAmountMm": 2.4,
+    "precipType": "snow",
+    "uvIndex": 7,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77847"
+    },
+    "temperatureC": 0.0,
+    "feelsLikeC": 0.0,
+    "windKph": 7.4,
+    "precipAmountMm": 3.0,
+    "precipType": "snow",
+    "uvIndex": 8,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77848"
+    },
+    "temperatureC": 1.0,
+    "feelsLikeC": 0.0,
+    "windKph": 8.8,
+    "precipAmountMm": 3.6,
+    "precipType": "snow",
+    "uvIndex": 9,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77849"
+    },
+    "temperatureC": 2.0,
+    "feelsLikeC": 1.5,
+    "windKph": 10.2,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 10,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7784a"
+    },
+    "temperatureC": 3.0,
+    "feelsLikeC": 3.0,
+    "windKph": 11.6,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7784b"
+    },
+    "temperatureC": 4.0,
+    "feelsLikeC": 3.0,
+    "windKph": 13.0,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 1,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7784c"
+    },
+    "temperatureC": 5.0,
+    "feelsLikeC": 4.5,
+    "windKph": 14.4,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 2,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7784d"
+    },
+    "temperatureC": 6.0,
+    "feelsLikeC": 6.0,
+    "windKph": 15.8,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7784e"
+    },
+    "temperatureC": 7.0,
+    "feelsLikeC": 6.0,
+    "windKph": 17.2,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 4,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7784f"
+    },
+    "temperatureC": 8.0,
+    "feelsLikeC": 7.5,
+    "windKph": 18.6,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 5,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77850"
+    },
+    "temperatureC": 9.0,
+    "feelsLikeC": 9.0,
+    "windKph": 20.0,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77851"
+    },
+    "temperatureC": 10.0,
+    "feelsLikeC": 9.0,
+    "windKph": 21.4,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77852"
+    },
+    "temperatureC": 11.0,
+    "feelsLikeC": 10.5,
+    "windKph": 22.8,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 8,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77853"
+    },
+    "temperatureC": 12.0,
+    "feelsLikeC": 12.0,
+    "windKph": 24.2,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 9,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77854"
+    },
+    "temperatureC": 13.0,
+    "feelsLikeC": 12.0,
+    "windKph": 25.6,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 10,
+    "weatherEmoji": "☀️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77855"
+    },
+    "temperatureC": 14.0,
+    "feelsLikeC": 13.5,
+    "windKph": 27.0,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77856"
+    },
+    "temperatureC": 15.0,
+    "feelsLikeC": 15.0,
+    "windKph": 28.4,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 1,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77857"
+    },
+    "temperatureC": 16.0,
+    "feelsLikeC": 15.0,
+    "windKph": 29.8,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 2,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77858"
+    },
+    "temperatureC": 17.0,
+    "feelsLikeC": 16.5,
+    "windKph": 31.2,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77859"
+    },
+    "temperatureC": 18.0,
+    "feelsLikeC": 18.0,
+    "windKph": 32.6,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 4,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7785a"
+    },
+    "temperatureC": 19.0,
+    "feelsLikeC": 18.0,
+    "windKph": 6.0,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 5,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7785b"
+    },
+    "temperatureC": 20.0,
+    "feelsLikeC": 19.5,
+    "windKph": 7.4,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7785c"
+    },
+    "temperatureC": 21.0,
+    "feelsLikeC": 21.0,
+    "windKph": 8.8,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7785d"
+    },
+    "temperatureC": 22.0,
+    "feelsLikeC": 21.0,
+    "windKph": 10.2,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 8,
+    "weatherEmoji": "☀️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7785e"
+    },
+    "temperatureC": 23.0,
+    "feelsLikeC": 22.5,
+    "windKph": 11.6,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 9,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7785f"
+    },
+    "temperatureC": 24.0,
+    "feelsLikeC": 24.0,
+    "windKph": 13.0,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 10,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77860"
+    },
+    "temperatureC": 25.0,
+    "feelsLikeC": 24.0,
+    "windKph": 14.4,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77861"
+    },
+    "temperatureC": 26.0,
+    "feelsLikeC": 25.5,
+    "windKph": 15.8,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 1,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77862"
+    },
+    "temperatureC": 27.0,
+    "feelsLikeC": 27.0,
+    "windKph": 17.2,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 2,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77863"
+    },
+    "temperatureC": 28.0,
+    "feelsLikeC": 27.0,
+    "windKph": 18.6,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77864"
+    },
+    "temperatureC": 29.0,
+    "feelsLikeC": 28.5,
+    "windKph": 20.0,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 4,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77865"
+    },
+    "temperatureC": 30.0,
+    "feelsLikeC": 30.0,
+    "windKph": 21.4,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 5,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77866"
+    },
+    "temperatureC": 31.0,
+    "feelsLikeC": 30.0,
+    "windKph": 22.8,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 6,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77867"
+    },
+    "temperatureC": 32.0,
+    "feelsLikeC": 31.5,
+    "windKph": 24.2,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77868"
+    },
+    "temperatureC": -4.0,
+    "feelsLikeC": -4.0,
+    "windKph": 25.6,
+    "precipAmountMm": 1.2,
+    "precipType": "snow",
+    "uvIndex": 8,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77869"
+    },
+    "temperatureC": -3.0,
+    "feelsLikeC": -4.0,
+    "windKph": 27.0,
+    "precipAmountMm": 1.8,
+    "precipType": "snow",
+    "uvIndex": 9,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7786a"
+    },
+    "temperatureC": -2.0,
+    "feelsLikeC": -2.5,
+    "windKph": 28.4,
+    "precipAmountMm": 2.4,
+    "precipType": "snow",
+    "uvIndex": 10,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7786b"
+    },
+    "temperatureC": -1.0,
+    "feelsLikeC": -1.0,
+    "windKph": 29.8,
+    "precipAmountMm": 3.0,
+    "precipType": "snow",
+    "uvIndex": 0,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7786c"
+    },
+    "temperatureC": 0.0,
+    "feelsLikeC": -1.0,
+    "windKph": 31.2,
+    "precipAmountMm": 3.6,
+    "precipType": "snow",
+    "uvIndex": 1,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7786d"
+    },
+    "temperatureC": 1.0,
+    "feelsLikeC": 0.5,
+    "windKph": 32.6,
+    "precipAmountMm": 4.2,
+    "precipType": "snow",
+    "uvIndex": 2,
+    "weatherEmoji": "❄️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7786e"
+    },
+    "temperatureC": 2.0,
+    "feelsLikeC": 2.0,
+    "windKph": 6.0,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7786f"
+    },
+    "temperatureC": 3.0,
+    "feelsLikeC": 2.0,
+    "windKph": 7.4,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 4,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77870"
+    },
+    "temperatureC": 4.0,
+    "feelsLikeC": 3.5,
+    "windKph": 8.8,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 5,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77871"
+    },
+    "temperatureC": 5.0,
+    "feelsLikeC": 5.0,
+    "windKph": 10.2,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77872"
+    },
+    "temperatureC": 6.0,
+    "feelsLikeC": 5.0,
+    "windKph": 11.6,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77873"
+    },
+    "temperatureC": 7.0,
+    "feelsLikeC": 6.5,
+    "windKph": 13.0,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 8,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77874"
+    },
+    "temperatureC": 8.0,
+    "feelsLikeC": 8.0,
+    "windKph": 14.4,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 9,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77875"
+    },
+    "temperatureC": 9.0,
+    "feelsLikeC": 8.0,
+    "windKph": 15.8,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 10,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77876"
+    },
+    "temperatureC": 10.0,
+    "feelsLikeC": 9.5,
+    "windKph": 17.2,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 0,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77877"
+    },
+    "temperatureC": 11.0,
+    "feelsLikeC": 11.0,
+    "windKph": 18.6,
+    "precipAmountMm": 4.8,
+    "precipType": "rain",
+    "uvIndex": 1,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77878"
+    },
+    "temperatureC": 12.0,
+    "feelsLikeC": 11.0,
+    "windKph": 20.0,
+    "precipAmountMm": 0.0,
+    "precipType": "none",
+    "uvIndex": 2,
+    "weatherEmoji": "⛅",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a77879"
+    },
+    "temperatureC": 13.0,
+    "feelsLikeC": 12.5,
+    "windKph": 21.4,
+    "precipAmountMm": 0.6,
+    "precipType": "rain",
+    "uvIndex": 3,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7787a"
+    },
+    "temperatureC": 14.0,
+    "feelsLikeC": 14.0,
+    "windKph": 22.8,
+    "precipAmountMm": 1.2,
+    "precipType": "rain",
+    "uvIndex": 4,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7787b"
+    },
+    "temperatureC": 15.0,
+    "feelsLikeC": 14.0,
+    "windKph": 24.2,
+    "precipAmountMm": 1.8,
+    "precipType": "rain",
+    "uvIndex": 5,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7787c"
+    },
+    "temperatureC": 16.0,
+    "feelsLikeC": 15.5,
+    "windKph": 25.6,
+    "precipAmountMm": 2.4,
+    "precipType": "rain",
+    "uvIndex": 6,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7787d"
+    },
+    "temperatureC": 17.0,
+    "feelsLikeC": 17.0,
+    "windKph": 27.0,
+    "precipAmountMm": 3.0,
+    "precipType": "rain",
+    "uvIndex": 7,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7787e"
+    },
+    "temperatureC": 18.0,
+    "feelsLikeC": 17.0,
+    "windKph": 28.4,
+    "precipAmountMm": 3.6,
+    "precipType": "rain",
+    "uvIndex": 8,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  },
+  {
+    "cityId": {
+      "$oid": "69ce7ff918f76accf3a7787f"
+    },
+    "temperatureC": 19.0,
+    "feelsLikeC": 18.5,
+    "windKph": 29.8,
+    "precipAmountMm": 4.2,
+    "precipType": "rain",
+    "uvIndex": 9,
+    "weatherEmoji": "🌧️",
+    "updatedAt": {
+      "$date": "2026-04-03T10:00:00.000Z"
+    }
+  }
+]

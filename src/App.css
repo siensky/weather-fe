@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 50% -10%, #5b7ed9 0%, #3a5ca8 34%, #4c3d77 65%, #e88737 100%);
+  color: #f8fafc;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.app-card {
+  width: min(720px, 100%);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.08));
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 26px;
+  box-shadow: 0 14px 42px rgba(9, 15, 38, 0.28);
+  padding: 24px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.app-subtitle {
+  margin: 6px 0 18px;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.search-section {
+  min-height: 210px;
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.search-input {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.search-input::placeholder {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.search-input:focus {
+  border-color: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.14);
+}
+
+.city-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  max-height: 210px;
+  overflow-y: auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 20;
+}
+
+.city-item {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: rgba(17, 24, 39, 0.4);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+}
+
+.city-item:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 20px rgba(6, 10, 26, 0.25);
+}
+
+.status-text {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.error-text {
+  color: #ffd1d1;
+}
+
+.weather-section {
+  min-height: 320px;
+}
+
+.weather-display {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 18px;
+  padding: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.11) 100%);
+}
+
+.weather-placeholder {
+  min-height: 260px;
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.9);
+  padding: 16px;
+}
+
+.toggle-button {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.weather-city {
+  margin: 14px 0 2px;
+  font-size: 1.25rem;
+}
+
+.weather-date {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.84);
+  font-weight: 500;
+}
+
+.weather-temp {
+  margin: 10px 0 4px;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+}
+
+.weather-icon {
+  font-size: 1.6rem;
+}
+
+.weather-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.weather-grid > div {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 12px;
+  padding: 10px;
+  color: #f8fafc;
+}
+
+@media (max-width: 560px) {
+  .app-card {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .weather-grid {
+    grid-template-columns: 1fr;
+  }
+}
